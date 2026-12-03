@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Conceptual architecture | NEXUS</title>
+<meta name="description" content="Explore proposed NEXUS data boundaries, governance, lineage, and technology decisions that remain open.">
+<link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="./index.html" aria-label="NEXUS home">
+<img src="./assets/mark.svg" width="36" height="36" alt="">
+<span>NEXUS<span class="brand-sub">Enterprise Data Intelligence</span>
+</span>
+</a>
+<nav aria-label="Main navigation">
+<a href="./index.html">Overview</a>
+<a href="./case-study.html">Case study</a>
+<a href="./architecture.html" aria-current="page">Architecture</a>
+<a href="./status.html">Project status</a>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<section class="document-hero">
+<div class="container">
+<p class="eyebrow">ARCHITECTURE FOUNDATION</p>
+<h1>Clear boundaries.<br>Shared understanding.</h1>
+<p class="lead">A conceptual flow from fictional source systems to governed information. The implementation stack remains open.</p>
+<p class="document-status">Proposed design · No backend deployed</p>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="eyebrow teal">PROPOSED INFORMATION FLOW</p>
+<h2>A path from source to decision.</h2>
+<p class="section-description">Each boundary has a distinct responsibility. The sequence is a design hypothesis to test against a future bounded use case.</p>
+<ol class="architecture-flow">
+<li>
+<span class="flow-kind">INPUT</span>
+<h3>Synthetic sources</h3>
+<p>Fictional contracts, deterministic generation, explicit assumptions.</p>
+</li>
+<li>
+<span class="flow-kind">CHECK</span>
+<h3>Ingestion</h3>
+<p>Schema validation, provenance, and clear failure handling.</p>
+</li>
+<li>
+<span class="flow-kind">REFINE</span>
+<h3>Transformations</h3>
+<p>Quality invariants, business rules, reproducible processing.</p>
+</li>
+<li>
+<span class="flow-kind">DEFINE</span>
+<h3>Shared meaning</h3>
+<p>Entity definitions, relationships, and consistent metrics.</p>
+</li>
+<li>
+<span class="flow-kind">USE</span>
+<h3>Governed views</h3>
+<p>A future read interface for a specific analytical question.</p>
+</li>
+</ol>
+<div class="governance-rail">
+<strong>Across every boundary</strong>
+<span>Governance · Lineage · Reproducibility · Cost control</span>
+</div>
+</div>
+</section>
+<section class="section foundation">
+<div class="container split-copy">
+<div>
+<p class="eyebrow teal">DESIGN BEFORE DEPENDENCIES</p>
+<h2>Technology follows<br>the question.</h2>
+<p>No database, backend framework, orchestrator, ontology engine, or product frontend has been selected. The public website is static HTML, CSS, and local SVG assets; it is not the future product interface.</p>
+</div>
+<div class="decision-stack">
+<article>
+<h3>Choose for local reproducibility</h3>
+<p>A future contributor should be able to understand and run the bounded scenario without a paid account.</p>
+</article>
+<article>
+<h3>Make failure visible</h3>
+<p>Invalid inputs, retries, incomplete data, and uncertain interpretations should have explicit behavior.</p>
+</article>
+<article>
+<h3>Keep the public boundary narrow</h3>
+<p>Publish safe explanations and earned evidence. Engineering work stays private; protected or real source data is outside the project.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container narrow">
+<h2>What exists today</h2>
+<p>The foundation provides repository boundaries, contributor rules, a static portfolio, and architecture and case study documents. A working source-to-insight flow remains future work.</p>
+<a class="button secondary" href="./status.html">Review open decisions</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<div>
+<a class="wordmark" href="./index.html">NEXUS</a>
+<p>Connecting data. Creating intelligence. Delivering value.</p>
+</div>
+<div class="footer-meta">
+<p>A synthetic-data project in development.</p>
+<a href="./status.html">Read the current implementation status</a>
+</div>
+</div>
+</footer>
+</body>
+</html>
