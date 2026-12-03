@@ -2,7 +2,7 @@
 
 ## Current state and prerequisites
 
-This source is a local foundation; remote existence, visibility, commits, and Pages status have not been verified. The only intended remote is arnesbitt/nexus-portfolio, PUBLIC. Do not publish the private engineering repository or its contents. Use the delivery package's guarded setup instructions to verify authenticated owner, all available owned repositories including private targets, and both exact names before creating anything.
+The PUBLIC repository https://github.com/arnesbitt/nexus-portfolio and live site https://arnesbitt.github.io/nexus-portfolio/ were verified on 3 December 2026. The source is main:/docs with standard branch-based GitHub Pages. Existing repository metadata, commit/content tree, built commit, and deployed file responses were checked. Do not recreate the repository or Pages configuration. Use the validation and verification steps below for future changes. Never publish private engineering source or data.
 
 The site is plain HTML/CSS/SVG under docs/. No build, packages, runtime secrets, backend, database, custom domain, or paid service is required. .nojekyll prevents Jekyll processing. Standard public GitHub Pages is the intended zero-cost host. No custom workflow is enabled; GitHub may use its internal Pages build/deployment infrastructure.
 
@@ -16,7 +16,7 @@ git log -1 --oneline
 node scripts/serve.mjs
 ```
 
-Review http://127.0.0.1:4173/nexus-portfolio/ at desktop and mobile widths, with keyboard-only navigation and 200% zoom. Verify every page, skip link, focus visibility, and the conceptual diagram. Stop the preview with Ctrl+C. Browser visual acceptance was not completed during bootstrap because browser control was stopped by its URL verification check; no alternate browser-control route was used.
+Review http://127.0.0.1:4173/nexus-portfolio/ at desktop and mobile widths, with keyboard-only navigation and 200% zoom. Verify every page, skip link, focus visibility, and the conceptual diagram. Stop the preview with Ctrl+C. Browser visual and keyboard acceptance remains pending; no automated browser review is claimed.
 
 ## Publish from the branch
 
@@ -51,6 +51,6 @@ if ($nexusPage.StatusCode -ne 200 -or $nexusPage.Content -notmatch 'NEXUS' -or $
 
 Allow GitHub's deployment to finish before verifying. Check the returned main:/docs source, built status, expected commit, no unexpected custom domain, HTTPS page response, page title, local stylesheet/SVG responses, navigation under the project base path, and nested not-found behavior. A successful push is not proof of a live Pages site.
 
-Expected address after success: https://arnesbitt.github.io/nexus-portfolio/ — this source snapshot does not assert it is live. Record actual URLs, visibility, main commit, file tree, Pages status, and HTTP evidence. Then update the public status and agents/ATLAS.md through a reviewed follow-up commit. Preserve the distinction between the implemented static portfolio and planned platform behavior.
+Verified live address: https://arnesbitt.github.io/nexus-portfolio/. Record the current main commit, content tree, Pages build, and HTTP evidence after each publication change. Keep public status and agents/ATLAS.md current. Preserve the distinction between the implemented static portfolio and planned platform behavior.
 
 Official references: [branch publishing](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [Pages REST API](https://docs.github.com/en/rest/pages/pages?apiVersion=2022-11-28). No license has been selected.

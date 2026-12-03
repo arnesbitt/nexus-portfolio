@@ -32,7 +32,7 @@ docs/ is the complete publication boundary. It includes local SVG brand assets, 
 
 ## Publishing and truthfulness
 
-Intended repository: arnesbitt/nexus-portfolio, PUBLIC. Intended Pages address after successful publication: https://arnesbitt.github.io/nexus-portfolio/ — not verified as live. Publish from main:/docs using standard GitHub Pages. The delivery package includes a guarded publisher that first authenticates the owner and rechecks both exact target repositories.
+Verified repository: [arnesbitt/nexus-portfolio](https://github.com/arnesbitt/nexus-portfolio), PUBLIC, on main. The [live portfolio](https://arnesbitt.github.io/nexus-portfolio/) is published from main:/docs through standard GitHub Pages. Authenticated metadata, commit/content tree, Pages build, and deployed files were verified on 3 December 2026. Repeat the deployment guide checks for later changes.
 
 The private engineering repository must never be copied here. Public content states implementation and planning separately; illustrative architecture is labeled conceptual. Only synthetic data may be introduced in future, and generated data stays ignored by default. No customer names, production records, secret inputs, performance claims, or paid dependencies are included.
 

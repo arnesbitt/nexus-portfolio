@@ -25,7 +25,7 @@ Read README.md and linked governance/status files before changes. Keep implement
 
 ## ATLAS assignment
 
-ATLAS owns data engineering bootstrap TASK-001, Sprint 0. Initial local foundation is prepared; remote creation, authenticated repository verification, push, and Pages publication are pending. Update the status document with evidence when that changes.
+ATLAS owns data engineering bootstrap TASK-001, Sprint 0. Repository setup, authenticated verification, initial push, and public static Pages publication were verified on 3 December 2026. Browser visual/keyboard acceptance remains pending. Backend and data engineering implementation remain planned. Keep status evidence current.
 
 ## Repository boundary
 
